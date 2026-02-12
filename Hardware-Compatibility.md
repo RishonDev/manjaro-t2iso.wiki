@@ -22,5 +22,5 @@ Unfortunately 2019 Mac Pro users are out of luck, as you may encounter errors du
 
 - Linux using APFS filesystems: Linux cannot read the internal SSD's macOS APFS partition's Data and System volume (for other APFS volumes, [linux-apfs-rw](https://github.com/linux-apfs/linux-apfs-rw) can be used for reading data, but attempting to write is risky).
 - macOS using Linux filesystems: There are FUSE implementations of some Linux Filesystems that can be used on macOS (but again, most only have experimental write support).
-- Dual Booting macOS IS A REQUIREMENT. Removing macOS may cause major issues. If anything breaks, your data cannot be recovered. You can remove some macOS caches & data if you need more storage.                                                  |
+- Dual Booting macOS IS A REQUIREMENT. Removing macOS may cause major issues. If anything breaks, your data cannot be recovered. You can remove some macOS caches & certain data if you need more storage.                                                  |
             

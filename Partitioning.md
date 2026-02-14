@@ -1,0 +1,42 @@
+# Partitioning on the internal drive
+Click the plus icon for each row and match you layout according to your desired layout:
+
+## With Swap
+Swap is just a partition where the system uses as extra RAM in case the system runs out of physical available RAM. I strongly do not recommend using more than 8GB, as SSDs are far slower than RAM. So do not think this going to add extra RAM to your device, it only serves as backup if your system so your system doesn't crash
+
+The layout should be like this:
+| Disk file                      | Name             | Type         | Mount                     | Size                    |
+|--------------------------------|------------------|--------------|---------------------------|-------------------------|
+| `/dev/nvme0n1p3` or `/dev/hda3`| Boot partition   | FAT partition| `/boot`                   | 1000 MiB                |
+| `dev/nvme0n1p4` or `/dev/hda4` | Swap             | Swap         | (Automatically taken care)| 2000 to 8000 MiB        | 
+| `dev/nvme0n1p5` or `/dev/hda5` | Root             | Ext4         | `/`                       | (Rest of the free space)|
+
+## Without Swap
+
+The layout should be like this:
+| Disk file                      | Name             | Type         | Mount                     | Size                    |
+|--------------------------------|------------------|--------------|---------------------------|-------------------------|
+| `/dev/nvme0n1p3` or `/dev/hda3`| Boot partition   | FAT partition| `/boot`                   | 1000 MiB                | 
+| `dev/nvme0n1p4` or `/dev/hda4` | Root             | Ext4         | `/`                       | (Rest of the free space)|
+
+# Partitioning on the external drive
+Click the plus icon for each row and match you layout according to your desired layout:
+
+## With Swap
+Swap is just a partition where the system uses as extra RAM in case the system runs out of physical available RAM. I strongly do not recommend using more than 8GB, as SSDs are far slower than RAM. So do not think this going to add extra RAM to your device, it only serves as backup if your system so your system doesn't crash
+
+The layout should be like this:
+| Disk file                      | Name             | Type         | Mount                     | Size                    |
+|--------------------------------|------------------|--------------|---------------------------|-------------------------|
+| `/dev/nvme0n1p1` or `/dev/hda1`| Boot partition   | FAT partition| `/boot`                   | 1000 MiB                |
+| `dev/nvme0n1p2` or `/dev/hda2` | Swap             | Swap         | (Automatically taken care)| 2000 to 8000 MiB        | 
+| `dev/nvme0n1p3` or `/dev/hda3` | Root             | Ext4         | `/`                       | (Rest of the free space)|
+
+## Without Swap
+
+The layout should be like this:
+| Disk file                      | Name             | Type         | Mount                     | Size                    |
+|--------------------------------|------------------|--------------|---------------------------|-------------------------|
+| `/dev/nvme0n1p1` or `/dev/hda1`| Boot partition   | FAT partition| `/boot`                   | 1000 MiB                | 
+| `dev/nvme0n1p2` or `/dev/hda2` | Root             | Ext4         | `/`                       | (Rest of the free space)|
+

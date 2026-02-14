@@ -28,7 +28,7 @@ Now set the desired name of the partition and size. Then click on Disk format me
 
 <img width="902" height="479" alt="image" src="https://github.com/user-attachments/assets/f73149d1-4c46-4470-bf3d-7b06caeec148" />
 
-The final options should look like this:
+The final options should look similarly this:
 
 <img width="902" height="479" alt="image" src="https://github.com/user-attachments/assets/067663b4-96b7-41ed-8346-0fd21ea4e16a" />
 

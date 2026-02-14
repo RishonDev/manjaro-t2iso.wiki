@@ -37,4 +37,12 @@ cd t2amdpatch
 ```
 Note that turning on safe graphics may stutter on some devices. Currently there's no proper method to get the dGPU to work flawlessly, because documentation about the T2 chip from Apple is non-existent. 
 
-# 
+# Fixing Suspend 
+You can use [deqrocks](https://github.com/deqrocks) script [here](https://github.com/deqrocks/T2Linux-Suspend-Fix)
+```zsh
+git clone https://github.com/deqrocks/T2Linux-Suspend-Fix t2suspendfix
+cd t2suspendfix
+chmod +x t2-suspend-fix.sh
+./t2-suspend-fix.sh
+```
+Follow the installation instructions.

@@ -61,7 +61,6 @@ sudo dd if=manjaro-xfce-26.0-t2-260207-linux612-t2.iso of=/dev/sda bs=1M status=
 Don't remove `status=progress` unless you want to stare at a blank terminal.
 
 # Note for the tech savvy
-1) This "Get started" page is written for everyone, even for the "I just want a working computer" guy
-2) Do not use balena Etcher. In my experience, its well known to break ISOs. The classic Rufus in DD mode does the same effect. On Linux/*nix based systems (Including macOS) the classic terminal is enough
+Do not use balena Etcher. In my experience, its well known to break ISOs. The classic Rufus in DD mode does the same effect. On Linux/*nix based systems (Including macOS) the classic terminal is enough
 
 You have now successfully created an Installation Media. You may proceed to the next step.

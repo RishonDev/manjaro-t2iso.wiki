@@ -7,7 +7,7 @@ Swap is just a partition where the system uses as extra RAM in case the system r
 The layout should be like this:
 | Disk file                      | Name             | Type         | Mount                     | Size                    |
 |--------------------------------|------------------|--------------|---------------------------|-------------------------|
-| `/dev/nvme0n1p3` or `/dev/hda3`| Boot partition   | FAT partition| `/boot`                   | 1000 MiB                |
+| `/dev/nvme0n1p3` or `/dev/hda3`| Boot partition   | FAT 32 partition| `/boot`                   | 1000 MiB                |
 | `dev/nvme0n1p4` or `/dev/hda4` | Swap             | Swap         | (Automatically taken care)| 2000 to 8000 MiB        | 
 | `dev/nvme0n1p5` or `/dev/hda5` | Root             | Ext4         | `/`                       | (Rest of the free space)|
 
@@ -16,7 +16,7 @@ The layout should be like this:
 The layout should be like this:
 | Disk file                      | Name             | Type         | Mount                     | Size                    |
 |--------------------------------|------------------|--------------|---------------------------|-------------------------|
-| `/dev/nvme0n1p3` or `/dev/hda3`| Boot partition   | FAT partition| `/boot`                   | 1000 MiB                | 
+| `/dev/nvme0n1p3` or `/dev/hda3`| Boot partition   | FAT32 partition| `/boot`                   | 1000 MiB                | 
 | `dev/nvme0n1p4` or `/dev/hda4` | Root             | Ext4         | `/`                       | (Rest of the free space)|
 
 # Partitioning on the external drive
@@ -28,7 +28,7 @@ Swap is just a partition where the system uses as extra RAM in case the system r
 The layout should be like this:
 | Disk file                      | Name             | Type         | Mount                     | Size                    |
 |--------------------------------|------------------|--------------|---------------------------|-------------------------|
-| `/dev/nvme0n1p1` or `/dev/hda1`| Boot partition   | FAT partition| `/boot`                   | 1000 MiB                |
+| `/dev/nvme0n1p1` or `/dev/hda1`| Boot partition   | FAT32 partition| `/boot`                   | 1000 MiB                |
 | `dev/nvme0n1p2` or `/dev/hda2` | Swap             | Swap         | (Automatically taken care)| 2000 to 8000 MiB        | 
 | `dev/nvme0n1p3` or `/dev/hda3` | Root             | Ext4         | `/`                       | (Rest of the free space)|
 
@@ -37,6 +37,6 @@ The layout should be like this:
 The layout should be like this:
 | Disk file                      | Name             | Type         | Mount                     | Size                    |
 |--------------------------------|------------------|--------------|---------------------------|-------------------------|
-| `/dev/nvme0n1p1` or `/dev/hda1`| Boot partition   | FAT partition| `/boot`                   | 1000 MiB                | 
+| `/dev/nvme0n1p1` or `/dev/hda1`| Boot partition   | FAT32 partition| `/boot`                   | 1000 MiB                | 
 | `dev/nvme0n1p2` or `/dev/hda2` | Root             | Ext4         | `/`                       | (Rest of the free space)|
 

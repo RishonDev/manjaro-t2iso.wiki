@@ -43,3 +43,5 @@ The layout should be like this:
 | `/dev/nvme0n1p1` or `/dev/hda1`| Boot partition |FAT 32 partition| `/boot`         | 1000 MiB                | boot  |
 | `dev/nvme0n1p2` or `/dev/hda2` | Swap           |Swap          | (Automatically set)| 2000 to 8000 MiB        | swap  |
 | `dev/nvme0n1p3` or `/dev/hda3` | Root           |Ext4          | `/`                | (Rest of the free space)| root  |
+
+Continue to "Finalising the installation"

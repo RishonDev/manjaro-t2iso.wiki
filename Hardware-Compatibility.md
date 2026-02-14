@@ -18,7 +18,7 @@ These are currently the hardware supported on T2 Linux:
 | Touch ID       | 🔴 Not working  | Generally in Linux, fingerprint scanners are not supported. |
 | T2 Audio Video Encoder | 🔴 Not working | Used for Sidecar on macOS |
 
-Unfortunately 2019 Mac Pro users are out of luck, as you may encounter errors during use. Altough we do offer support, we can guarantee that it is a plug-in-play replacement for macOS. 
+Unfortunately 2019 Mac Pro users are out of luck, as you may encounter errors during use. Altough we do offer support, we can't guarantee that it is a plug-in-play replacement for macOS. 
 
 - Linux using APFS filesystems: Linux cannot read the internal SSD's macOS APFS partition's Data and System volume (for other APFS volumes, [linux-apfs-rw](https://github.com/linux-apfs/linux-apfs-rw) can be used for reading data, but attempting to write is risky).
 - macOS using Linux filesystems: There are FUSE implementations of some Linux Filesystems that can be used on macOS (but again, most only have experimental write support).

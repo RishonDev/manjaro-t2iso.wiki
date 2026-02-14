@@ -1,5 +1,5 @@
 # Partitioning on the internal drive
-Click the plus icon for each row and match you layout according to your desired layout:
+Click the `Create` button for each row and match you layout according to your desired layout:
 
 ## With Swap
 Swap is just a partition where the system uses as extra RAM in case the system runs out of physical available RAM. I strongly do not recommend using more than 8GB, as SSDs are far slower than RAM. So do not think this going to add extra RAM to your device, it only serves as backup if your system so your system doesn't crash

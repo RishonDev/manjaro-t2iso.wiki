@@ -17,7 +17,7 @@ Open Command Prompt as Administrator and type the following
 ```cmd
 copy /B manjaro-*.z* manjaro.iso.zip
 ```
-After the command finished, you can now unzip the ISO normally in File Explorer and you can delete the `manjaro.iso.zip` file. Keep the `.z01` and the other `.zip` for backup. You can skip to Flashing to your USB Stick.
+After the command finished, you can now unzip the ISO normally in File Explorer and you can delete the `manjaro.iso.zip` file. Keep the `.z01` and the other `.zip` for backup(if you wish), and unzip the newly generated .zip file. You can skip to Flashing to your USB Stick.
 
 ### macOS, Linux, and *nix systems:
 Open Terminal (Or Console on some Linux Systems) and type `cat`. Then open your file browser and drag the `.z01` file into the terminal. Then press the spacebar and then repeat for the `.zip` file. Then type `> manjaro.iso.zip`, and press Enter.
